@@ -1,0 +1,8 @@
+{
+  "name": "Meridian General Clinic — Hospital Operations Dashboard",
+  "description": "Operations dashboard for Meridian General Clinic covering patient admissions, bed turnover, doctor duty rosters, appointments, OPD waiting tokens, and billing clearance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
